@@ -59,5 +59,6 @@ Actualmente trabajo como **Software Analyst en Clínica San Gabriel** (Lima, Per
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-%23000000.svg?logo=netlify&logoColor=white)](https://portafolio-kevint.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-torres-arista-417b1a17a/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?logo=whatsapp&logoColor=white)](https://wa.me/51970838672)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/kevin_tav24/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/kevin.oruevargas/)
